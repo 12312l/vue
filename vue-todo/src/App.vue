@@ -35,7 +35,7 @@ const clearAll = () => {
     <div class="todo-list">
       <div v-for="(todo, index) in todos" :key="index" class="todo-block">
         <span class="todo-text">{{ todo }}</span>
-        <button class="delete" @click="deleteTodo(index)">🗑</button>
+  <button class="delete" @click="deleteTodo(index)"><i class="fa fa-trash"></i></button>
       </div>
     </div>
 
@@ -47,6 +47,15 @@ const clearAll = () => {
 </template>
 
 <style>
+.app {
+  /* ...existing code... */
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #5fd4f4 0%, #6e7ff3 100%);
+}
 .app {
   width: 350px;
   margin: 50px auto;
